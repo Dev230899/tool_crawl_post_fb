@@ -1,0 +1,35 @@
+2026/12/03-16:13:40.709 16e82 Reusing MANIFEST /home/phuoc-hv/Desktop/dev230899/crawl_group_fb/chrome_profile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/12/03-16:13:40.710 16e82 Recovering log #10
+2026/12/03-16:13:40.710 16e82 Reusing old log /home/phuoc-hv/Desktop/dev230899/crawl_group_fb/chrome_profile/Default/Local Storage/leveldb/000010.log 
+2026/12/03-16:16:41.812 16e86 Level-0 table #13: started
+2026/12/03-16:16:41.813 16e86 Level-0 table #13: 12997 bytes OK
+2026/12/03-16:16:41.814 16e86 Delete type=0 #10
+2026/12/03-16:16:41.816 16e86 Compacting 4@0 + 0@1 files
+2026/12/03-16:16:41.817 16e86 Generated table #14@0: 25 keys, 1339 bytes
+2026/12/03-16:16:41.817 16e86 Compacted 4@0 + 0@1 files => 1339 bytes
+2026/12/03-16:16:41.818 16e86 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/03-16:16:41.819 16e86 Delete type=2 #3
+2026/12/03-16:16:41.819 16e86 Delete type=2 #9
+2026/12/03-16:16:41.819 16e86 Delete type=2 #13
+2026/12/03-16:16:41.819 16e86 Delete type=2 #6
+2026/12/03-16:28:41.813 16e86 Level-0 table #16: started
+2026/12/03-16:28:41.817 16e86 Level-0 table #16: 13559 bytes OK
+2026/12/03-16:28:41.826 16e86 Delete type=0 #12
+2026/12/03-16:41:41.812 16e86 Level-0 table #18: started
+2026/12/03-16:41:41.815 16e86 Level-0 table #18: 13755 bytes OK
+2026/12/03-16:41:41.817 16e86 Delete type=0 #15
+2026/12/03-16:54:41.812 16e86 Level-0 table #20: started
+2026/12/03-16:54:41.815 16e86 Level-0 table #20: 13745 bytes OK
+2026/12/03-16:54:41.817 16e86 Delete type=0 #17
+2026/12/03-17:04:41.813 16e86 Level-0 table #22: started
+2026/12/03-17:04:41.818 16e86 Level-0 table #22: 14178 bytes OK
+2026/12/03-17:04:41.824 16e86 Delete type=0 #19
+2026/12/03-17:04:41.825 16e86 Compacting 4@0 + 1@1 files
+2026/12/03-17:04:41.831 16e86 Generated table #23@0: 25 keys, 1343 bytes
+2026/12/03-17:04:41.831 16e86 Compacted 4@0 + 1@1 files => 1343 bytes
+2026/12/03-17:04:41.833 16e86 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/03-17:04:41.836 16e86 Delete type=2 #22
+2026/12/03-17:04:41.837 16e86 Delete type=2 #20
+2026/12/03-17:04:41.837 16e86 Delete type=2 #16
+2026/12/03-17:04:41.837 16e86 Delete type=2 #18
+2026/12/03-17:04:41.837 16e86 Delete type=2 #14

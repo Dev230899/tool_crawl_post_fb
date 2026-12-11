@@ -1,0 +1,152 @@
+
+from datetime import datetime
+
+MAX_GROUPS_PER_KEYWORD = 100
+
+SCROLL_LIMIT = 10
+CRAWL_STARTED_AT = datetime.now().strftime("%Y%m%d_%H%M%S")
+
+OUTPUT_CSV = f"data/groups_{CRAWL_STARTED_AT}.csv"
+OUTPUT_JSON = f"data/groups_{CRAWL_STARTED_AT}.json"
+
+FACEBOOK_SEARCH_URL = (
+    "https://www.facebook.com/search/groups/?q={}"
+)
+
+CODE_KEYWORDS = [
+    "Lập trình",
+    "Cộng đồng lập trình viên",
+    "Học lập trình",
+    "Lập trình Python",
+    "Python Việt Nam",
+    "Lập trình Java",
+    "Java Developer",
+    "JavaScript Việt Nam",
+    "ReactJS",
+    "NodeJS",
+    "PHP Việt Nam",
+    "Laravel",
+    "Flutter Việt Nam",
+    "Android Developer",
+    "iOS Developer",
+    "Lập trình Flutter",
+    "C# .NET",
+    "Golang Việt Nam",
+    "C++ Programming",
+    "Web Developer",
+    "Frontend Developer",
+    "Backend Developer",
+    "Fullstack Developer",
+    "Software Engineer",
+    "Database",
+    "MongoDB Việt Nam",
+    "MySQL",
+    "SQL Server",
+    "GitHub",
+    "Open Source Việt Nam",
+    "IT Việt Nam",
+    "Cộng đồng IT",
+]
+
+VPS_KEYWORDS = [
+    "VPS",
+    "VPS Việt Nam",
+    "VPS giá rẻ",
+    "VPS miễn phí",
+    "Cloud VPS",
+    "Linux VPS",
+    "Windows VPS",
+    "VPS server",
+    "Thuê VPS",
+    "Mua bán VPS",
+    "Hosting Việt Nam",
+    "Web Hosting",
+    "Cloud Server",
+    "Dedicated Server",
+    "Server Linux",
+    "Quản trị Server",
+    "DevOps",
+    "System Admin",
+    "AWS",
+    "Google Cloud",
+    "Microsoft Azure",
+    "DigitalOcean",
+    "Hetzner",
+    "Contabo",
+    "Proxmox",
+]
+
+AI_KEYWORDS = [
+    "AI Việt Nam",
+    "Trí tuệ nhân tạo",
+    "Artificial Intelligence",
+    "Generative AI",
+    "AI Community",
+    "ChatGPT Việt Nam",
+    "OpenAI",
+    "Claude AI",
+    "Google Gemini",
+    "Machine Learning",
+    "Deep Learning",
+    "Data Science",
+    "Data Scientist",
+    "Computer Vision",
+    "Natural Language Processing",
+    "NLP Việt Nam",
+    "LLM",
+    "Large Language Model",
+    "Fine Tuning LLM",
+    "RAG AI",
+    "LangChain",
+    "AI Agent",
+    "AI Automation",
+    "Automation Python",
+    "Stable Diffusion",
+    "ComfyUI",
+    "Midjourney",
+    "AI Image Generation",
+    "AI Video",
+    "AI Coding",
+    "Cursor AI",
+    "GitHub Copilot",
+]
+
+GAME_KEYWORDS = [
+    "Game Việt Nam",
+    "Cộng đồng Game",
+    "Gaming Việt Nam",
+    "Game thủ Việt Nam",
+    "PC Gaming",
+    "Mobile Gaming",
+    "Esports Việt Nam",
+    "Game Online",
+    "Game Offline",
+    "Game Android",
+    "Game iOS",
+    "Game Steam",
+    "Steam Việt Nam",
+    "Game Developer",
+    "Lập trình Game",
+    "Unity Việt Nam",
+    "Unity Developer",
+    "Unreal Engine Việt Nam",
+    "Game Design",
+    "Game Development",
+    "Indie Game Developer",
+    "Game Modding",
+    "Minecraft Việt Nam",
+    "Roblox Việt Nam",
+    "PUBG Việt Nam",
+    "Liên Minh Huyền Thoại",
+    "Valorant Việt Nam",
+    "GTA V Việt Nam",
+    "Server Game",
+    "Game Server",
+]
+
+KEYWORD_CATEGORIES = {
+    "VPS_KEYWORDS": VPS_KEYWORDS,
+    "CODE_KEYWORDS": CODE_KEYWORDS,
+    "AI_KEYWORDS": AI_KEYWORDS,
+    "GAME_KEYWORDS": GAME_KEYWORDS,
+}
